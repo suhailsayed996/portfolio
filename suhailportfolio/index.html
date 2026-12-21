@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio, resume and bio-data of Suhail Sayed Baroudwale.">
+  <title>Suhail Sayed Baroudwale | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Home">SB<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="resume.html">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">&#9790;</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">PERSONAL PORTFOLIO</p>
+          <h1>Suhail Sayed<br><span>Baroudwale.</span></h1>
+          <p class="hero-role">Computer Science &amp; Engineering Student</p>
+          <p class="intro">
+            I am a 5th-semester B.E. student at Jain College of Engineering and Technology, Hubballi,
+            seeking an opportunity to build a career as a Software Engineer, applying my programming skills,
+            problem-solving abilities and technical knowledge.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="resume.html">View Resume <span aria-hidden="true">&#8599;</span></a>
+            <a class="button secondary" href="biodata.html">View Bio-data</a>
+          </div>
+
+          <div class="quick-facts">
+            <div>
+              <strong>5th</strong>
+              <span>Semester</span>
+            </div>
+            <div>
+              <strong>9.5</strong>
+              <span>CGPA*</span>
+            </div>
+            <div>
+              <strong>2028</strong>
+              <span>Expected graduation</span>
+            </div>
+          </div>
+          <p class="footnote">*As provided for the B.E. programme through the current semester.</p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-ring">
+            <img src="profile.jpg" alt="Suhail Sayed Baroudwale">
+          </div>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to learning &amp; opportunities
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-band">
+      <div class="about-inner">
+        <p class="eyebrow">ABOUT THIS WEBSITE</p>
+        <div class="about-content">
+          <p>
+            This website brings together my resume, educational qualifications, technical skills,
+            project work and personal bio-data in one clean, responsive interface. Built using HTML5,
+            CSS3 and JavaScript with light and dark theme support.
+          </p>
+          <div class="highlights-grid">
+            <a class="highlight-card" href="resume.html">
+              <span class="highlight-label">01 &middot; Resume</span>
+              <strong>Education, Skills &amp; Projects</strong>
+              <p>View academic qualifications, programming languages, projects and achievements.</p>
+            </a>
+            <a class="highlight-card" href="biodata.html">
+              <span class="highlight-label">02 &middot; Bio-data</span>
+              <strong>Personal Details &amp; Declaration</strong>
+              <p>View personal profile information, languages known, hobbies and contact details.</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="currentYear"></span> Suhail Sayed Baroudwale. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
